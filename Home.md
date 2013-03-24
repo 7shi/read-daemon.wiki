@@ -34,7 +34,6 @@
 5.11.1|224～226|miettal     |済|http://www.slideshare.net/miettal/bsd-75111-224226p
 5.11.2|226～228|furandon_pig|未|
 5.12  |228～230|syuu1228    |済|
-5.12.1|230～231|alumican    |未|
 
 2012.12.22(土) [BSDカーネルの設計と実装 読書会 (6)](http://www.zusaar.com/event/466003)
 * P.173～（第5章メモリ管理）
