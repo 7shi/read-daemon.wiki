@@ -10,7 +10,7 @@
 -------------|---|----------|---|------
 5.13         |237|miettal    |未|
 5.13.2       |242|geek_alice |済|http://www.slideshare.net/geek_alice/bsd-daemon-read-17555392
-5.13.3       |245|alumican   |未|
+5.13.3       |245|alumican   |済|
 5.13.4       |247|kagamiwari |未|
 5.13.5-5.13.7|248|geek_alice |未|
 
