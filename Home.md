@@ -4,22 +4,23 @@
 
 ## 開催履歴
 
+2013.05.19(日) [BSDカーネルの設計と実装 読書会 (11)](http://connpass.com/event/2339/)
+
+章         |ページ|担当      |状態|リンク
+-------------|---|----------|---|------
+5.4          |189|           |未|
+5.10.4       |217|           |未|
+5.11.2       |226|K5_sem     |未|
+5.13.4       |247|kagamiwari |未|
+5.13.5-5.13.7|248|geek_alice |未|
+
 2013.04.27(土) [BSDカーネルの設計と実装 読書会 (10)](http://www.zusaar.com/event/604003)
 
 章         |ページ|担当      |状態|リンク
 -------------|---|----------|---|------
-5.13         |237|miettal    |未|
+5.13         |237|miettal    |済|
 5.13.2       |242|geek_alice |済|http://www.slideshare.net/geek_alice/bsd-daemon-read-17555392
 5.13.3       |245|alumican   |済|
-5.13.4       |247|kagamiwari |未|
-5.13.5-5.13.7|248|geek_alice |未|
-
-章    |ページ   |担当 |状態|リンク
-------|--------|-----|---|------
-5.3   |182～188|7shi  |済|http://sdrv.ms/160BJhK
-5.4   |189～194|      |未|
-5.10.4|217～220|      |未|
-5.11.2|226～228|K5_sem|未|
 
 2013.03.23(土) [BSDカーネルの設計と実装 読書会 (9)](http://www.zusaar.com/event/523053)
 
@@ -62,7 +63,7 @@
 --------|--------|-----------|---|------
 5.1     |173～179|miettal     |済|http://www.slideshare.net/miettal/bsd-551-173179p
 5.2     |179～181|K5_sem      |済|
-5.3     |182～188|7shi        |未|
+5.3     |182～188|7shi        |済|http://sdrv.ms/160BJhK
 5.4     |189～194|_mason_x    |未|
 5.5     |194～203|alumican    |済|http://www.slideshare.net/yutakamatsuzawa/bsd-15871824
 5.6     |203～207|shinaisan   |済|http://www.slideshare.net/shinaisan/read-daemon-on-20121208-by-shinaisan
