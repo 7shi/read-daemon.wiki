@@ -18,7 +18,7 @@
 
 章         |ページ|担当      |状態|リンク
 -------------|---|----------|---|------
-5.13         |237|miettal    |済|
+5.13         |237|miettal    |済|http://www.slideshare.net/miettal/bsd-10513-237p239p
 5.13.2       |242|geek_alice |済|http://www.slideshare.net/geek_alice/bsd-daemon-read-17555392
 5.13.3       |245|alumican   |済|
 
