@@ -12,8 +12,7 @@
 5.10.4       |217|           |未|
 5.11.2       |226|K5_sem     |未|
 
-2013.05.19(日) [BSDカーネルの設計と実装 読書会 (11)](http://connpass.com/event/2339/)
-[togetter](http://togetter.com/li/506601)
+2013.05.19(日) [BSDカーネルの設計と実装 読書会 (11)](http://connpass.com/event/2339/) | [togetter](http://togetter.com/li/506601)
 
 章         |ページ|担当      |状態|リンク
 -------------|---|----------|---|------
