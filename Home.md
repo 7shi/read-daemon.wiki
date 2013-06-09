@@ -58,7 +58,6 @@
 5.10          |212～214|shinaisan|済|
 5.10.1        |214～215|K5_sem   |済|
 5.10.2～5.10.3|215～216|miettal  |済|http://www.slideshare.net/miettal/bsd-5-5102-215216p
-5.10.4        |217～220|yyamano  |未|
 5.11          |220～224|syuu1228 |済|
 
 2012.12.08(土) [BSDカーネルの設計と実装 読書会 (5)](http://www.zusaar.com/event/451004)
