@@ -16,9 +16,9 @@
 
 章         |ページ|担当      |状態|リンク
 -------------|---|----------|---|------
-5.13.4       |247|kagamiwari |済|
+5.13.4       |247|kagamiwari |済|http://www.slideshare.net/kagamiwari/2013-0609bsd-22675351
 5.13.5-5.13.7|248|geek_alice |済|http://www.slideshare.net/geek_alice/bs-dread5135
-演習問題について|- |K5_sem     |済|http://www.slideshare.net/kagamiwari/2013-0609bsd-22675351
+演習問題について|- |K5_sem     |済|
 
 2013.04.27(土) [BSDカーネルの設計と実装 読書会 (10)](http://www.zusaar.com/event/604003)
 
