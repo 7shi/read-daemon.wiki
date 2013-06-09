@@ -48,7 +48,6 @@
 章    |ページ  |担当      |状態|リンク
 ------|--------|-----------|---|------
 5.11.1|224～226|miettal     |済|http://www.slideshare.net/miettal/bsd-75111-224226p
-5.11.2|226～228|furandon_pig|未|
 5.12  |228～230|syuu1228    |済|
 
 2012.12.22(土) [BSDカーネルの設計と実装 読書会 (6)](http://www.zusaar.com/event/466003)
@@ -70,7 +69,6 @@
 5.1     |173～179|miettal     |済|http://www.slideshare.net/miettal/bsd-551-173179p
 5.2     |179～181|K5_sem      |済|
 5.3     |182～188|7shi        |済|http://sdrv.ms/160BJhK
-5.4     |189～194|_mason_x    |未|
 5.5     |194～203|alumican    |済|http://www.slideshare.net/yutakamatsuzawa/bsd-15871824
 5.6     |203～207|shinaisan   |済|http://www.slideshare.net/shinaisan/read-daemon-on-20121208-by-shinaisan
 5.7～5.9|207～212|furandon_pig|済|http://wiki.livedoor.jp/n7shi/d/fpig_readDaemon_20121222
