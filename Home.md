@@ -1,6 +1,6 @@
 # BSDカーネルの設計と実装 読書会
 
-会場: http://w.livedoor.jp/ikebin/
+[会場情報](https://bitbucket.org/7shi/ikebin/wiki/sched)
 
 ## 開催履歴
 
