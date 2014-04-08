@@ -96,13 +96,13 @@
 * P.173～（第5章メモリ管理）
 
 章      |ページ  |担当      |状態|リンク
---------|--------|-----------|---|------
-5.1     |173～179|miettal     |済|http://www.slideshare.net/miettal/bsd-551-173179p
-5.2     |179～181|K5_sem      |済|
-5.3     |182～188|7shi        |済|http://sdrv.ms/160BJhK
-5.5     |194～203|alumican    |済|http://www.slideshare.net/yutakamatsuzawa/bsd-15871824
-5.6     |203～207|shinaisan   |済|http://www.slideshare.net/shinaisan/read-daemon-on-20121208-by-shinaisan
-5.7～5.9|207～212|furandon_pig|済|http://wiki.livedoor.jp/n7shi/d/fpig_readDaemon_20121222
+--------|--------|---------|---|------
+5.1     |173～179|miettal  |済|http://www.slideshare.net/miettal/bsd-551-173179p
+5.2     |179～181|K5_sem   |済|
+5.3     |182～188|7shi     |済|http://sdrv.ms/160BJhK
+5.5     |194～203|alumican |済|http://www.slideshare.net/yutakamatsuzawa/bsd-15871824
+5.6     |203～207|shinaisan|済|http://www.slideshare.net/shinaisan/read-daemon-on-20121208-by-shinaisan
+5.7～5.9|207～212|[[furandon_pig]]|済|[[furandon_pig/20121222]]
 
 2012.11.10(土) [BSDカーネルの設計と実装 読書会 (4)](http://www.zusaar.com/event/422055)
 * P.170～171（第4章プロセス管理 演習問題）
