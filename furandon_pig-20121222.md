@@ -94,6 +94,8 @@
 * 保護属性(アクセス保護)はハードウェアの機能を利用する
     * i386の場合、VM_PROT_READとVM_PROT_EXECUTEは一緒に設定される
     * i386アーキテクチャにおける制限事項により、READ,EXECUTEを一緒に立てておく必要がある
+    * 保護単位は稼働ハードウェアに依存する
+    * 設定可能な属性は読み込み・書き込み・実行
 
 ```c
 sys/vm/vm_mmap.c
@@ -132,8 +134,6 @@ sys/i386/include/vmparam.h
  50 #define VM_PROT_READ_IS_EXEC    /* if you can read -- then you can exec */
 ```
 
-    * 保護単位は稼働ハードウェアに依存する
-    * 設定可能な属性は読み込み・書き込み・実行
 * mprotect()処理の際、vm_map_entry構造体が参照される
     * vm_map_entry->protection
     * 既存の権限と同じ場合は何もしない
