@@ -125,7 +125,8 @@ sys/vm/vm_mmap.c
  662         }
  663         return (EINVAL);
  664 }
-
+```
+```c
 sys/i386/include/vmparam.h
  46 /*
  47  * Machine dependent constants for 386.
