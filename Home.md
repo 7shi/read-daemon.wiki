@@ -175,17 +175,3 @@
 
 オンライン
 http://fxr.watson.org/
-
-ダウンロード
-http://cvsup6.freebsd.org/pub/FreeBSD-Archive/old-releases/i386/ISO-IMAGES/5.2/
-* 5.2-RELEASE-i386-miniinst.isoをダウンロード
-* ISOファイルをマウントするなどして、src/ssys.aa～alを展開します。GNU tarでは変なエラーが出ますが無視します。
-
-```sh
-$ cat ssys.* | tar xvzf -
-(snip)
-gzip: stdin: decompression OK, trailing garbage ignored
-sys/vm/vnode_pager.h
-tar: Child returned status 2
-tar: Error is not recoverable: exiting now
-```
