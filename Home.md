@@ -1,6 +1,8 @@
 # BSDカーネルの設計と実装 読書会
 
-[会場情報](https://bitbucket.org/7shi/ikebin/wiki/sched)
+* [会場情報](https://bitbucket.org/7shi/ikebin/wiki/sched)
+* 本の対象はFreeBSD 5.2-R (P.15より)
+    * オンラインでソースを参照 ⇒ http://fxr.watson.org/
 
 ## 進捗状況
 
@@ -185,10 +187,3 @@
 
 2012.07.08(日) [UNIX 4.3BSDの設計と実装 読書会 (1)](http://atnd.org/events/30174)
 * P.i～21（献辞～原著の序～訳者の序～第1章～第2章 2.1）
-
-## ソースコード
-
-本の対象はFreeBSD 5.2-R (P.15より)
-
-オンライン
-http://fxr.watson.org/
