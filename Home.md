@@ -6,12 +6,22 @@
 
 ## 進捗状況
 
-章 | ページ | タイトル | 進捗 | 予定
+章 | ページ | タイトル | 進捗 | 年月
 ---:|-------|---------|----:|---
-11|P.475～509|プロセス間通信|37%|2014.11
-12|P.511～550|ネットワーク通信|0%|2014.12～2015.01
-13|P.551～627|ネットワークプロトコル|0%|2015.02～2015.04
-14|P.631～653|起動と終了|0%|2015.05
+1|P.39～57|歴史と目標|100%|2012.[7(1)](http://atnd.org/events/30174)
+2|P.59～86|FreeBSDの設計概要|100%|2012.[7(1)](http://atnd.org/events/30174),[7(2)](http://atnd.org/events/30671)
+3|P.87～113|カーネルサービス|100%|2012.[8](http://atnd.org/events/31042),[11](http://www.zusaar.com/event/422055)
+4|P.117～172|プロセス管理|100%|2012.[9](http://atnd.org/events/31872),[10](http://www.zusaar.com/event/391154),[11](http://www.zusaar.com/event/422055)
+5|P.173～252|メモリ管理|100%|2012.[12(1)](http://www.zusaar.com/event/451004),[12(2)](http://www.zusaar.com/event/466003),2013.[1](http://www.zusaar.com/event/478005),[2](http://www.zusaar.com/event/488004),[3](http://www.zusaar.com/event/523053),[4](http://www.zusaar.com/event/604003),[5](http://connpass.com/event/2339/),[6](http://connpass.com/event/2534/),[7](http://connpass.com/event/2690/)
+6|P.255～301|入出力システムの概要|100%|2013.[7](http://connpass.com/event/2690/),[8](http://connpass.com/event/3029/),[9](http://connpass.com/event/3364/)
+7|P.303～333|デバイス|100%|2013.[10](http://connpass.com/event/3579/),[11](http://connpass.com/event/3897/)
+8|P.335～424|ローカルファイルシステム|100%|2013.[11](http://connpass.com/event/3897/),2014.[1](http://connpass.com/event/4472/),[2](http://connpass.com/event/4809/),[3](http://connpass.com/event/5248/),[4](http://connpass.com/event/5579/),[5](http://connpass.com/event/6165/),[6](http://connpass.com/event/6582/),[7](http://connpass.com/event/7088/),[8](http://connpass.com/event/7793/)
+9|P.425～454|ネットワークファイルシステム|100%|2014.[9](http://connpass.com/event/8153/),[10](http://connpass.com/event/9295/)
+10|P.455～472|端末デバイス管理|100%|2014.[7](http://connpass.com/event/7088/),[8](http://connpass.com/event/7793/)
+11|P.475～509|プロセス間通信|37%|2014.[10](http://connpass.com/event/9295/),11
+12|P.511～550|ネットワーク通信|0%|2014.12,2015.1
+13|P.551～627|ネットワークプロトコル|0%|2015.2,3,4
+14|P.631～653|起動と終了|0%|2015.5
 
 ## 開催履歴
 
