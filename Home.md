@@ -19,9 +19,19 @@
 2014.10.19(日) [BSDカーネルの設計と実装 読書会 (27・再)](http://connpass.com/event/9295/)  
 2014.10.13(月) 【延期】[BSDカーネルの設計と実装 読書会 (27)](http://connpass.com/event/8857/)
 * P.442（9.3 性能向上のための技術）～
+* [@shigemk2](https://twitter.com/shigemk2)さんによるレポート
+    * [FreeBSD NFSおさらい](http://shigemk2.hatenablog.com/entry/2014/10/19/FreeBSD_NFS%E3%81%8A%E3%81%95%E3%82%89%E3%81%84)
+    * [9.3 性能向上のための技術](http://shigemk2.hatenablog.com/entry/2014/10/19/9.3_%E6%80%A7%E8%83%BD%E5%90%91%E4%B8%8A%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E6%8A%80%E8%A1%93)
+    * [9.3.1 リース](http://shigemk2.hatenablog.com/entry/2014/10/19/9.3.1_%E3%83%AA%E3%83%BC%E3%82%B9)
+    * [11 プロセス間通信](http://shigemk2.hatenablog.com/entry/2014/10/19/11_%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9%E9%96%93%E9%80%9A%E4%BF%A1)
+    * [11.1.1 ソケットの利用](http://shigemk2.hatenablog.com/entry/2014/10/19/11.1.1_%E3%82%BD%E3%82%B1%E3%83%83%E3%83%88%E3%81%AE%E5%88%A9%E7%94%A8)
+    * [11.2 実装の構造と概要](http://shigemk2.hatenablog.com/entry/2014/10/19/11.2_%E5%AE%9F%E8%A3%85%E3%81%AE%E6%A7%8B%E9%80%A0%E3%81%A8%E6%A6%82%E8%A6%81)
 
 2014.09.20(土) [BSDカーネルの設計と実装 読書会 (26)](http://connpass.com/event/8153/)
 * P.425（第9章 ネットワークファイルシステム）～
+* [@shigemk2](https://twitter.com/shigemk2)さんによるレポート
+    * [ネットワークファイルシステム1 歴史と概要](http://shigemk2.hatenablog.com/entry/2014/09/20/%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A01_%E6%AD%B4%E5%8F%B2%E3%81%A8%E6%A6%82%E8%A6%81_%23readDaemon)
+    * [ネットワークファイルシステム2 NFSの構造と動作の仕組み](http://shigemk2.hatenablog.com/entry/2014/09/20/%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A02_NFS%E3%81%AE%E6%A7%8B%E9%80%A0%E3%81%A8%E5%8B%95%E4%BD%9C%E3%81%AE)
 
 2014.08.17(日) [BSDカーネルの設計と実装 読書会 (25)](http://connpass.com/event/7793/)
 * P.416（8.9.7 ブロックのクラスタ化）～
@@ -30,6 +40,8 @@
 2014.07.26(土) [BSDカーネルの設計と実装 読書会 (24)](http://connpass.com/event/7088/)
 * P.455（10 端末デバイス管理）～P.461（10.4 tty構造体）
 * P.412（8.9.6 割り当てメカニズム）～
+* [@shigemk2](https://twitter.com/shigemk2)さんによるレポート
+    * [割り当てメカニズム](http://shigemk2.hatenablog.com/entry/2014/07/26/%E5%89%B2%E3%82%8A%E5%BD%93%E3%81%A6%E3%83%A1%E3%82%AB%E3%83%8B%E3%82%BA%E3%83%A0)
 
 2014.06.21(土) [BSDカーネルの設計と実装 読書会 (23)](http://connpass.com/event/6582/)
 * P.398（8.8 ローカルファイル保管機構）～
