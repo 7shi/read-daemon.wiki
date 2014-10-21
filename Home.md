@@ -93,63 +93,63 @@
 
 2013.05.19(日) [BSDカーネルの設計と実装 読書会 (11)](http://connpass.com/event/2339/) | [togetter](http://togetter.com/li/506601)
 
-章         |ページ|担当      |状態|リンク
--------------|---|----------|---|------
-5.13.4       |247|kagamiwari |済|http://www.slideshare.net/kagamiwari/2013-0609bsd-22675351
-5.13.5～5.13.7|248|geek_alice |済|http://www.slideshare.net/geek_alice/bs-dread5135
-演習問題について|- |K5_sem     |済|
+章         |ページ|担当      |リンク
+-------------|---|----------|------
+5.13.4       |247|kagamiwari |http://www.slideshare.net/kagamiwari/2013-0609bsd-22675351
+5.13.5～5.13.7|248|geek_alice |http://www.slideshare.net/geek_alice/bs-dread5135
+演習問題について|- |K5_sem     |
 
 2013.04.27(土) [BSDカーネルの設計と実装 読書会 (10)](http://www.zusaar.com/event/604003)
 
-章         |ページ|担当      |状態|リンク
--------------|---|----------|---|------
-5.13         |237|miettal    |済|http://www.slideshare.net/miettal/bsd-10513-237p239p
-5.13.2       |242|geek_alice |済|http://www.slideshare.net/geek_alice/bsd-daemon-read-17555392
-5.13.3       |245|alumican   |済|
+章         |ページ|担当      |リンク
+-------------|---|----------|------
+5.13         |237|miettal    |http://www.slideshare.net/miettal/bsd-10513-237p239p
+5.13.2       |242|geek_alice |http://www.slideshare.net/geek_alice/bsd-daemon-read-17555392
+5.13.3       |245|alumican   |
 
 2013.03.23(土) [BSDカーネルの設計と実装 読書会 (9)](http://www.zusaar.com/event/523053)
 
-章  |ページ|担当    |状態|リンク
-------|---|----------|---|------
-5.12.3|235|K5_sem     |済|
-5.12.4|236|takarakasai|済|
-5.13.1|240|7shi       |済|なし
+章  |ページ|担当    |リンク
+------|---|----------|------
+5.12.3|235|K5_sem     |
+5.12.4|236|takarakasai|
+5.13.1|240|7shi       |なし
 
 2013.02.09(土) [BSDカーネルの設計と実装 読書会 (8)](http://www.zusaar.com/event/488004)
 
-章 |ページ|担当    |状態|リンク
-------|---|---------|---|------
-5.12.1|230|alumican  |済|
-5.12.2|231|geek_alice|済|なし
+章 |ページ|担当    |リンク
+------|---|---------|------
+5.12.1|230|alumican  |
+5.12.2|231|geek_alice|なし
 
 2013.01.06(日) [BSDカーネルの設計と実装 読書会 (7)](http://www.zusaar.com/event/478005)
 
-章    |ページ  |担当      |状態|リンク
-------|--------|-----------|---|------
-5.11.1|224～226|miettal     |済|http://www.slideshare.net/miettal/bsd-75111-224226p
-5.12  |228～230|syuu1228    |済|
+章    |ページ  |担当      |リンク
+------|--------|-----------|------
+5.11.1|224～226|miettal     |http://www.slideshare.net/miettal/bsd-75111-224226p
+5.12  |228～230|syuu1228    |
 
 2012.12.22(土) [BSDカーネルの設計と実装 読書会 (6)](http://www.zusaar.com/event/466003)
 * P.173～（第5章メモリ管理）
 
-章            |ページ  |担当   |状態|リンク
---------------|--------|--------|---|------
-5.10          |212～214|shinaisan|済|
-5.10.1        |214～215|K5_sem   |済|
-5.10.2～5.10.3|215～216|miettal  |済|http://www.slideshare.net/miettal/bsd-5-5102-215216p
-5.11          |220～224|syuu1228 |済|
+章            |ページ  |担当   |リンク
+--------------|--------|--------|------
+5.10          |212～214|shinaisan|
+5.10.1        |214～215|K5_sem   |
+5.10.2～5.10.3|215～216|miettal  |http://www.slideshare.net/miettal/bsd-5-5102-215216p
+5.11          |220～224|syuu1228 |
 
 2012.12.08(土) [BSDカーネルの設計と実装 読書会 (5)](http://www.zusaar.com/event/451004)
 * P.173～（第5章メモリ管理）
 
-章      |ページ  |担当      |状態|リンク
---------|--------|---------|---|------
-5.1     |173～179|miettal  |済|http://www.slideshare.net/miettal/bsd-551-173179p
-5.2     |179～181|K5_sem   |済|
-5.3     |182～188|7shi     |済|http://sdrv.ms/160BJhK
-5.5     |194～203|alumican |済|http://www.slideshare.net/yutakamatsuzawa/bsd-15871824
-5.6     |203～207|shinaisan|済|http://www.slideshare.net/shinaisan/read-daemon-on-20121208-by-shinaisan
-5.7～5.9|207～212|[[furandon_pig]]|済|[[furandon_pig 20121222]]
+章      |ページ  |担当      |リンク
+--------|--------|---------|------
+5.1     |173～179|miettal  |http://www.slideshare.net/miettal/bsd-551-173179p
+5.2     |179～181|K5_sem   |
+5.3     |182～188|7shi     |http://sdrv.ms/160BJhK
+5.5     |194～203|alumican |http://www.slideshare.net/yutakamatsuzawa/bsd-15871824
+5.6     |203～207|shinaisan|http://www.slideshare.net/shinaisan/read-daemon-on-20121208-by-shinaisan
+5.7～5.9|207～212|[[furandon_pig]]|[[furandon_pig 20121222]]
 
 2012.11.10(土) [BSDカーネルの設計と実装 読書会 (4)](http://www.zusaar.com/event/422055)
 * P.170～171（第4章プロセス管理 演習問題）
