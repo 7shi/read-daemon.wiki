@@ -29,7 +29,7 @@
 * P.488（11.4 データ構造）～
 
 2014.10.19(日) [BSDカーネルの設計と実装 読書会 (27・再)](http://connpass.com/event/9295/)  
-2014.10.13(月) 【延期】[BSDカーネルの設計と実装 読書会 (27)](http://connpass.com/event/8857/)
+~~2014.10.13(月) 【延期】[BSDカーネルの設計と実装 読書会 (27)](http://connpass.com/event/8857/)~~
 * P.442（9.3 性能向上のための技術）～
 * [@shigemk2](https://twitter.com/shigemk2)さんによるレポート
     * [FreeBSD NFSおさらい](http://shigemk2.hatenablog.com/entry/2014/10/19/FreeBSD_NFS%E3%81%8A%E3%81%95%E3%82%89%E3%81%84)
