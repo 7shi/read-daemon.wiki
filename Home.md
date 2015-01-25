@@ -19,11 +19,14 @@
 9|P.425～454|ネットワークファイルシステム|100%|2014.[9](http://connpass.com/event/8153/),[10](http://connpass.com/event/9295/)
 10|P.455～472|端末デバイス管理|100%|2014.[7](http://connpass.com/event/7088/),[8](http://connpass.com/event/7793/)
 11|P.475～509|プロセス間通信|100%|2014.[10](http://connpass.com/event/9295/),[11](http://connpass.com/event/9493/)
-12|P.511～550|ネットワーク通信|65%|2014.[12](http://connpass.com/event/10280/),2015.[1](http://connpass.com/event/10945/)
-13|P.551～627|ネットワークプロトコル|0%|2015.[1](http://connpass.com/event/10945/),2,3
+12|P.511～550|ネットワーク通信|100%|2014.[12](http://connpass.com/event/10280/),2015.[1](http://connpass.com/event/10945/)
+13|P.551～627|ネットワークプロトコル|3%|2015.[1](http://connpass.com/event/10945/),[2](http://connpass.com/event/11499/),3
 14|P.631～653|起動と終了|0%|2015.4
 
 ## 開催履歴
+
+2015.02.15(日) [BSDカーネルの設計と実装 読書会 (31)](http://connpass.com/event/11499/)
+* P.553（13.1.1 IPv4アドレス）～
 
 2015.01.25(日) [BSDカーネルの設計と実装 読書会 (30)](http://connpass.com/event/10945/)
 * P.537（12.5.2 経路選択）～
