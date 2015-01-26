@@ -30,12 +30,15 @@
 
 2015.01.25(日) [BSDカーネルの設計と実装 読書会 (30)](http://connpass.com/event/10945/)
 * P.537（12.5.2 経路選択）～
+* [@shigemk2](https://twitter.com/shigemk2)さんによるレポート: [BSDカーネルの設計と実装 読書会 (30) #readDaemon](http://shigemk2.hatenablog.com/entry/2015/01/25/BSD%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AB%E3%81%AE%E8%A8%AD%E8%A8%88%E3%81%A8%E5%AE%9F%E8%A3%85_%E8%AA%AD%E6%9B%B8%E4%BC%9A_%2830%29_%23readDaemon)
 
 2014.12.27(土) [BSDカーネルの設計と実装 読書会 (29)](http://connpass.com/event/10280/)
 * P.514（12.1.2 通信プロトコル）～
+* [@shigemk2](https://twitter.com/shigemk2)さんによるレポート: [BSDカーネルの設計と実装 読書会 (29) #readDaemon](http://shigemk2.hatenablog.com/entry/2014/12/27/BSD%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AB%E3%81%AE%E8%A8%AD%E8%A8%88%E3%81%A8%E5%AE%9F%E8%A3%85_%E8%AA%AD%E6%9B%B8%E4%BC%9A_%2829%29_%23readDaemon)
 
 2014.11.24(月) [BSDカーネルの設計と実装 読書会 (28)](http://connpass.com/event/9493/)
 * P.488（11.4 データ構造）～
+* [@shigemk2](https://twitter.com/shigemk2)さんによるレポート: [BSDカーネルの設計と実装 読書会 (28) #readDaemon](http://shigemk2.hatenablog.com/entry/2014/11/24/BSD%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AB%E3%81%AE%E8%A8%AD%E8%A8%88%E3%81%A8%E5%AE%9F%E8%A3%85_%E8%AA%AD%E6%9B%B8%E4%BC%9A_%2828%29_%23readDaemon)
 
 2014.10.19(日) [BSDカーネルの設計と実装 読書会 (27・再)](http://connpass.com/event/9295/)  
 ~~2014.10.13(月) 【延期】[BSDカーネルの設計と実装 読書会 (27)](http://connpass.com/event/8857/)~~
