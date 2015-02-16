@@ -30,6 +30,7 @@
 
 2015.02.15(日) [BSDカーネルの設計と実装 読書会 (31)](http://connpass.com/event/11499/)
 * P.553（13.1.1 IPv4アドレス）～
+* [@shigemk2](https://twitter.com/shigemk2)さんによるレポート: [BSDカーネルの設計と実装 読書会 (31) #readDaemon](http://shigemk2.hatenablog.com/entry/2015/02/15/BSD%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AB%E3%81%AE%E8%A8%AD%E8%A8%88%E3%81%A8%E5%AE%9F%E8%A3%85_%E8%AA%AD%E6%9B%B8%E4%BC%9A_%2831%29_%23readDaemon)
 
 2015.01.25(日) [BSDカーネルの設計と実装 読書会 (30)](http://connpass.com/event/10945/)
 * P.537（12.5.2 経路選択）～
