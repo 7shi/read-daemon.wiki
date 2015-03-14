@@ -25,8 +25,12 @@
 
 ## 開催履歴
 
+2015.04.05(日) [BSDカーネルの設計と実装 読書会 (33)](http://connpass.com/event/13047/)
+* P.588（13.7.5 再送処理）～
+
 2015.03.14(土) [BSDカーネルの設計と実装 読書会 (32)](http://connpass.com/event/12110/)
 * P.568（13.4.1 TCP接続の状態）～
+* [@shigemk2](https://twitter.com/shigemk2)さんによるレポート: [BSDカーネルの設計と実装 読書会 (32) #readDaemon ](http://shigemk2.hatenablog.com/entry/readdaemon32)
 
 2015.02.15(日) [BSDカーネルの設計と実装 読書会 (31)](http://connpass.com/event/11499/)
 * P.553（13.1.1 IPv4アドレス）～
