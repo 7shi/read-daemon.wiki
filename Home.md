@@ -20,17 +20,21 @@
 10|P.455～472|端末デバイス管理|100%|2014.[7](http://connpass.com/event/7088/),[8](http://connpass.com/event/7793/)
 11|P.475～509|プロセス間通信|100%|2014.[10](http://connpass.com/event/9295/),[11](http://connpass.com/event/9493/)
 12|P.511～550|ネットワーク通信|100%|2014.[12](http://connpass.com/event/10280/),2015.[1](http://connpass.com/event/10945/)
-13|P.551～627|ネットワークプロトコル|48%|2015.[1](http://connpass.com/event/10945/),[2](http://connpass.com/event/11499/),[3](http://connpass.com/event/12110/),[4](http://connpass.com/event/13047/),5
+13|P.551～627|ネットワークプロトコル|80%|2015.[1](http://connpass.com/event/10945/),[2](http://connpass.com/event/11499/),[3](http://connpass.com/event/12110/),[4](http://connpass.com/event/13047/),5
 14|P.631～653|起動と終了|0%|2015.6
 
 ## 開催履歴
 
+2015.05.23(土) [BSDカーネルの設計と実装 読書会 (34)](http://connpass.com/event/13825/)
+* P.613（13.10.3 鍵管理）～
+
 2015.04.05(日) [BSDカーネルの設計と実装 読書会 (33)](http://connpass.com/event/13047/)
 * P.588（13.7.5 再送処理）～
+* [@shigemk2](https://twitter.com/shigemk2)さんによるレポート: [BSDカーネルの設計と実装 読書会 (33) #readDaemon](http://shigemk2.hatenablog.com/entry/readdaemon33)
 
 2015.03.14(土) [BSDカーネルの設計と実装 読書会 (32)](http://connpass.com/event/12110/)
 * P.568（13.4.1 TCP接続の状態）～
-* [@shigemk2](https://twitter.com/shigemk2)さんによるレポート: [BSDカーネルの設計と実装 読書会 (32) #readDaemon ](http://shigemk2.hatenablog.com/entry/readdaemon32)
+* [@shigemk2](https://twitter.com/shigemk2)さんによるレポート: [BSDカーネルの設計と実装 読書会 (32) #readDaemon](http://shigemk2.hatenablog.com/entry/readdaemon32)
 
 2015.02.15(日) [BSDカーネルの設計と実装 読書会 (31)](http://connpass.com/event/11499/)
 * P.553（13.1.1 IPv4アドレス）～
