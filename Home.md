@@ -20,8 +20,8 @@
 10|P.455～472|端末デバイス管理|100%|2014.[7](http://connpass.com/event/7088/),[8](http://connpass.com/event/7793/)
 11|P.475～509|プロセス間通信|100%|2014.[10](http://connpass.com/event/9295/),[11](http://connpass.com/event/9493/)
 12|P.511～550|ネットワーク通信|100%|2014.[12](http://connpass.com/event/10280/),2015.[1](http://connpass.com/event/10945/)
-13|P.551～627|ネットワークプロトコル|80%|2015.[1](http://connpass.com/event/10945/),[2](http://connpass.com/event/11499/),[3](http://connpass.com/event/12110/),[4](http://connpass.com/event/13047/),[5](http://connpass.com/event/13825/)
-14|P.631～653|起動と終了|0%|2015.6
+13|P.551～627|ネットワークプロトコル|100%|2015.[1](http://connpass.com/event/10945/),[2](http://connpass.com/event/11499/),[3](http://connpass.com/event/12110/),[4](http://connpass.com/event/13047/),[5](http://connpass.com/event/13825/)
+14|P.631～653|起動と終了|35%|2015.[6](http://connpass.com/event/15673/)
 
 ## 開催履歴
 
