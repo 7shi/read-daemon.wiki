@@ -25,8 +25,12 @@
 
 ## 開催履歴
 
+2015.06.28(日) [BSDカーネルの設計と実装 読書会 (35) 最終回](http://connpass.com/event/15673/)
+* P.639（14.4.2 カーネルスレッドの初期化）～
+
 2015.05.23(土) [BSDカーネルの設計と実装 読書会 (34)](http://connpass.com/event/13825/)
 * P.613（13.10.3 鍵管理）～
+* [@shigemk2](https://twitter.com/shigemk2)さんによるレポート: [BSDカーネルの設計と実装 読書会 (34) まとめ #readDaemon](http://www.shigemk2.com/entry/readdaemon34)
 
 2015.04.05(日) [BSDカーネルの設計と実装 読書会 (33)](http://connpass.com/event/13047/)
 * P.588（13.7.5 再送処理）～
