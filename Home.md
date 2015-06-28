@@ -1,5 +1,7 @@
 # BSDカーネルの設計と実装 読書会
 
+無事に完走しました！
+
 * [会場情報](https://bitbucket.org/7shi/ikebin/wiki/sched)
 * 本の対象はFreeBSD 5.2-R (P.15より)
     * オンラインでソースを参照 ⇒ http://fxr.watson.org/
@@ -21,12 +23,13 @@
 11|P.475～509|プロセス間通信|100%|2014.[10](http://connpass.com/event/9295/),[11](http://connpass.com/event/9493/)
 12|P.511～550|ネットワーク通信|100%|2014.[12](http://connpass.com/event/10280/),2015.[1](http://connpass.com/event/10945/)
 13|P.551～627|ネットワークプロトコル|100%|2015.[1](http://connpass.com/event/10945/),[2](http://connpass.com/event/11499/),[3](http://connpass.com/event/12110/),[4](http://connpass.com/event/13047/),[5](http://connpass.com/event/13825/)
-14|P.631～653|起動と終了|35%|2015.[5](http://connpass.com/event/13825/),[6](http://connpass.com/event/15673/)
+14|P.631～653|起動と終了|100%|2015.[5](http://connpass.com/event/13825/),[6](http://connpass.com/event/15673/)
 
 ## 開催履歴
 
 2015.06.28(日) [BSDカーネルの設計と実装 読書会 (35) 最終回](http://connpass.com/event/15673/)
 * P.639（14.4.2 カーネルスレッドの初期化）～
+* [@shigemk2](https://twitter.com/shigemk2)さんによるレポート: [BSDカーネルの設計と実装 読書会 (35) 最終回 まとめ #readDaemon](http://www.shigemk2.com/entry/readdaemon35_final)
 
 2015.05.23(土) [BSDカーネルの設計と実装 読書会 (34)](http://connpass.com/event/13825/)
 * P.613（13.10.3 鍵管理）～
